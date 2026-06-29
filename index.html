@@ -104,7 +104,7 @@
             <button class="product-carousel__scroll-btn product-carousel__scroll-btn--right"></button>
         </div>
     </section>
-    <section class="block product-line">
+    <section class="product-line">
         <h2 class="product-line__title">Our special dessert</h2>
         <div class="product-carousel">
             <button class="product-carousel__scroll-btn product-carousel__scroll-btn--left"></button>
@@ -157,7 +157,7 @@
         <img class="section-surrounded-with-images__image" src="images/coffee-beans-1.png" alt="Coffee beans">
         <div class="container">
             <div class="section-surrounded-with-images__centered-block section-surrounded-with-images__centered-block--shifted-left">
-                <p class="centered-block__title">Check Out Our Best Coffee Beans</p>
+                <p class="explore-our-products__title">Check Out Our Best Coffee Beans</p>
                 <button class="centered-block__action-button centered-block__action-button--mt-24">Explore Our Products &raquo;</button>
             </div>
         </div>
@@ -280,18 +280,20 @@
     <section class="subscription section-surrounded-with-images">
         <img class="section-surrounded-with-images__image" src="images/coffee-beans-3.png" alt="Coffee beans">
         <div class="container">
-            <div class="subscription-block-header">
-                <p class="subscription-block-header__title">Join in and get 15% off!</p>
-                <p class="subscription-block-header__subtitle">Subscribe to our newsletter and get 15% off discount code.</p>
+            <div class="section-surrounded-with-images__centered-block">
+                <div class="subscription-block-header">
+                    <p class="subscription-block-header__title">Join in and get 15% off!</p>
+                    <p class="subscription-block-header__subtitle">Subscribe to our newsletter and get 15% off discount code.</p>
+                </div>
+                <form class="subscription__form" action="#">
+                    <input type="text" id="subscription__email" name="email" aria-label="Your email" placeholder="Email address">
+                    <svg id="subscription__letter-icon" class="letter-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#30261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 6L12 13L2 6" stroke="#30261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <input type="submit" id="subscription__subscribe-button" value="Subscribe">
+                </form>
             </div>
-            <form class="subscription__form" action="#">
-                <input type="text" id="subscription__email" name="email" aria-label="Your email" placeholder="Email address">
-                <svg id="subscription__letter-icon" class="letter-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#30261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M22 6L12 13L2 6" stroke="#30261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <input type="submit" id="subscription__subscribe-button" value="Subscribe">
-            </form>
         </div>
         <img class="section-surrounded-with-images__image" src="images/coffee-beans-3.png" alt="Coffee beans">
     </section>
@@ -333,7 +335,7 @@
                         <p class="footer__block-text"><a href="#">Jobs</a></p>
                     </div>
                 </div>
-                <div class="footer__block footer__block-social-media" style="margin-top: 98px">
+                <div class="footer__block footer__block-social-media">
                     <p class="footer__block-header">SOCIAL MEDIA</p>
                     <div class="footer__block-body">
                         <a href="#">
