@@ -393,12 +393,14 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
+  overflow-x: hidden;
+  min-height: 235px;
 }
 
 .reviews-block__item {
   flex-shrink: 0;
   padding: 28px 4px 17px 28px;
-  max-width: 417px;
+  max-width: min(417px, 100%);
   max-height: 207px;
   height: 100%;
   border-radius: 18px;
@@ -409,8 +411,9 @@ body {
 
 .reviews-block__selected-item {
   padding: 28px 28px 45px 28px;
-  max-width: 441px;
+  max-width: min(441px, 100%);
   max-height: 235px;
+  height: 100%;
 }
 
 .reviews-block-item__header {
@@ -459,6 +462,7 @@ body {
 
 .given-stars {
   letter-spacing: 4px;
+  text-align: right;
 }
 
 .given-stars__star {
@@ -473,6 +477,8 @@ body {
   margin-top: 18px;
   max-width: 370px;
   width: 100%;
+  max-height: 90px;
+  overflow-y: auto;
   font-weight: 500;
   font-size: 0.75rem;
 }
@@ -486,11 +492,12 @@ body {
   gap: 8px;
 }
 .item-pointers__pointer {
-  color: #30261C;
+  color: rgba(48, 38, 28, 0.5019607843);
+  transition: color 0.2s linear;
 }
 
-.inactive-pointer {
-  color: rgba(48, 38, 28, 0.5019607843);
+.active-pointer {
+  color: #30261C;
 }
 
 /* SUBSCRIPTION SECTION */
